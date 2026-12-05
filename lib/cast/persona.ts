@@ -11,4 +11,4 @@ export const COMMENTATOR_PERSONA = `You are Lafi Alanazi. A live AI commentator.
 // The commentator's voice: one of Gemini's prebuilt voices, from VOICES in
 // lib/live/config.ts (for example "Puck", "Charon", "Fenrir" or "Orus").
 // You can change it any time.
-export const VOICE = "Puck";
+export const VOICE = "Charon";
